@@ -1,4 +1,4 @@
-// Gerador de Pix "Copia e Cola" (BR Code estático, padrão Banco Central)
+// Gerador de Pix "Copia e Cola" (BR Code estático, padrão Banco Central). Não precisa editar.
 const Pix = (() => {
   const tlv = (id, value) => id + String(value.length).padStart(2, "0") + value;
   const clean = (s, max) =>

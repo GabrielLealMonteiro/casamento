@@ -5,14 +5,22 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Lista de Presentes</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Great+Vibes&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/style.css" />
 </head>
 <body data-page="presentes">
   <nav class="nav" id="nav"></nav>
 
-  <section class="section top">
-    <h2>Lista de presentes</h2>
+  <header class="page-hero" id="page-hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-sub">Com carinho</p>
+      <h1>Lista de presentes</h1>
+    </div>
+  </header>
+
+  <section class="section">
     <p class="lead" id="gift-intro"></p>
     <div class="toolbar">
       <div class="filters" id="filters"></div>
@@ -23,8 +31,10 @@
       </select>
     </div>
     <div class="gifts" id="gifts"></div>
-    <p class="small pix-note">🔒 Pagamento via Pix direto para os noivos. Sem taxas, sem cadastro.</p>
+    <p class="small pix-note">Pagamento via Pix direto para os noivos. Sem taxas, sem cadastro.</p>
   </section>
+
+  <section class="photo-break" data-break="presentes-1"></section>
 
   <div class="modal" id="modal">
     <div class="modal-box">
@@ -50,7 +60,7 @@
       <form id="gift-form" class="form compact">
         <input name="nome" placeholder="Seu nome" required />
         <textarea name="mensagem" placeholder="Mensagem para os noivos (opcional)"></textarea>
-        <button class="btn" type="submit">Já fiz o Pix 💛</button>
+        <button class="btn" type="submit">Já fiz o Pix</button>
         <p class="form-msg" id="gift-msg"></p>
       </form>
     </div>
@@ -59,6 +69,8 @@
   <footer class="footer" id="footer"></footer>
   <script src="https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.min.js"></script>
   <script src="js/config.js"></script>
+  <script src="js/fotos.js"></script>
+  <script src="js/programa.js"></script>
   <script src="js/pix.js"></script>
   <script src="js/app.js"></script>
 </body>

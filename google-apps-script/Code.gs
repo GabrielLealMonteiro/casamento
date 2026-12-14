@@ -12,9 +12,9 @@ function doPost(e) {
     const sh = getSheet(ss, "Presentes", ["Data", "Nome", "Presente", "Cotas", "Valor (R$)", "Mensagem", "Conferido no extrato?"]);
     sh.appendRow([agora, p.nome, p.presente, Number(p.cotas || 1), Number(p.valor), p.mensagem || "", ""]);
   } else {
-    const sh = getSheet(ss, "RSVP", ["Data", "Nome", "WhatsApp", "Presença", "Acompanhantes", "Nomes acompanhantes", "Restrições", "Mensagem"]);
+    const sh = getSheet(ss, "RSVP", ["Data", "Nome", "WhatsApp", "Presença", "Acompanhantes", "Nomes acompanhantes", "Mensagem"]);
     sh.appendRow([agora, p.nome, p.telefone || "", p.presenca, Number(p.acompanhantes || 0),
-                  p.nomes_acompanhantes || "", p.restricoes || "", p.mensagem || ""]);
+                  p.nomes_acompanhantes || "", p.mensagem || ""]);
   }
   return ContentService.createTextOutput(JSON.stringify({ ok: true })).setMimeType(ContentService.MimeType.JSON);
 }
